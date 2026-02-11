@@ -1,2 +1,7 @@
 # sngsngsngBot
-Telegram bot link and short description
+
+## Telegram бот
+👉 https://t.me/Sngsngsng_bot
+
+## Сипаттама
+Бұл Telegram бот.
